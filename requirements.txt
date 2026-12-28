@@ -1,0 +1,18 @@
+# Same generation of libraries as the original Colab run (January 2026).
+# Python 3.11 and Java 11 or later are needed.
+python-terrier==1.0
+pyterrier==1.0.1
+pyterrier-alpha==0.16.4
+pyterrier-adaptive==0.2.0
+pyterrier-dr==0.7.0
+pyterrier_t5==0.2.1
+pyterrier_rag==0.3.0
+transformers==4.57.3
+sentence-transformers==5.2.0
+pandas<3
+numpy<2.4
+nltk
+python-dateutil
+tqdm
+jupyter
+ipywidgets
