@@ -18,7 +18,7 @@ Comparison of sparse retrieval (BM25, PL2, RM3), bi-encoders, a cross-encoder (M
 | BM25 | 300 | 347 | **0.947** |
 | Bi-encoder (all-MiniLM-L6-v2) | 300 | 347 | 0.683 |
 
-Only the rows with the same documents and queries can be compared. For RAG (100 questions), T5-FiD reaches F1 0.43 and exact match 0.30; the F1 of Flan-T5 (below 0.01) does not measure the model, because the input is cut at 512 tokens and the question, placed after the retrieved text, is almost always left out.
+Only the rows with the same documents and queries can be compared. For RAG (100 questions), T5-FiD and Flan-T5 give similar results: F1 0.43 and 0.48, exact match 0.30 and 0.31.
 
 ## How to run it locally (Windows, NVIDIA GPU)
 
